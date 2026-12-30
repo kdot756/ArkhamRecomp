@@ -4,7 +4,7 @@ Batman: Arkham Origins for Xbox Series X and Series S in Dev Mode. Up to 1440p, 
 
 You need your own copy of the game. Nothing from the game is included here.
 
-**[Download the latest version](https://github.com/kdot756/ArkhamRecomp/releases/latest)** and get `ArkhamRecomp-0.6.1.zip`.
+**[Download the latest version](https://github.com/kdot756/ArkhamRecomp/releases/latest)** and get `ArkhamRecomp-0.6.4.zip`.
 
 ## What you need
 
@@ -39,6 +39,8 @@ Put your own DLC for the game on the USB drive, as copied from an Xbox 360 (file
 57520828 > 00000002). Choose DLC in the menu, then Add DLC, and pick a file, or a folder to add all in it.
 The app copies it to the Xbox. The next time you choose Play it gets the graphics of each new pack ready, which can
 take a few minutes for a story DLC. Cold, Cold Heart is then in the game's own main menu.
+With Cold, Cold Heart added, the game can pause for a moment before its menu.
+You don't need a title update (TU) for it, and the app doesn't take them.
 
 ## Suits
 
@@ -66,5 +68,5 @@ from the game.
 Copyright (C) 2026 the Arkham Recomp authors. Free software under the GNU GPL, version 2 or later.
 Built with a changed ReXGlue SDK (based on Xenia) and with parts of EdgeOfTimeRecomp, XenosRecomp, plume, D3D12 Memory
 Allocator, libmspack, LLVM and the DirectX Shader Compiler. Their licenses are in the licenses folder.
-The source is in ArkhamRecomp-0.6.1-source.zip, on the same download page. You don't need it to play, but pass it on if
+The source is in ArkhamRecomp-0.6.4-source.zip, on the same download page. You don't need it to play, but pass it on if
 you pass this on.
