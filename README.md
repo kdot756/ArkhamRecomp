@@ -4,7 +4,7 @@ Batman: Arkham Origins for Xbox Series X and Series S in Dev Mode. Up to 1440p, 
 
 You need your own copy of the game. Nothing from the game is included here.
 
-**[Download the latest version](https://github.com/kdot756/ArkhamRecomp/releases/latest)** and get `ArkhamRecomp-0.6.4.zip`.
+**[Download the latest version](https://github.com/kdot756/ArkhamRecomp/releases/latest)** and get `ArkhamRecomp-0.6.6.zip`.
 
 ## What you need
 
@@ -53,6 +53,8 @@ on. The app remembers the suit you wore last, for all your saves. Cold, Cold Hea
 Graphics has resolution, frame rate, brightness, colors and motion blur.
 A Series S starts at 1080p, a Series X at 1440p.
 Options has sound: Stereo plays everything on two speakers, Surround is for 5.1.
+Language in Options changes the menus and subtitles: English, French, German, Italian, Korean, Polish, Russian or
+Spanish (Mexico or Spain). If your disc lacks one, the game stays in English. The voices are the ones on your disc.
 
 ## Problems
 
@@ -68,5 +70,5 @@ from the game.
 Copyright (C) 2026 the Arkham Recomp authors. Free software under the GNU GPL, version 2 or later.
 Built with a changed ReXGlue SDK (based on Xenia) and with parts of EdgeOfTimeRecomp, XenosRecomp, plume, D3D12 Memory
 Allocator, libmspack, LLVM and the DirectX Shader Compiler. Their licenses are in the licenses folder.
-The source is in ArkhamRecomp-0.6.4-source.zip, on the same download page. You don't need it to play, but pass it on if
+The source is in ArkhamRecomp-0.6.6-source.zip, on the same download page. You don't need it to play, but pass it on if
 you pass this on.
